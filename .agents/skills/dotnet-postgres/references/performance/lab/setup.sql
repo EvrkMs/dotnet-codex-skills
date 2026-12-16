@@ -1,0 +1,32 @@
+SHOW server_version;
+CREATE EXTENSION pg_stat_statements;
+CREATE EXTENSION pgstattuple;
+CREATE ROLE bench LOGIN;
+CREATE SCHEMA bench AUTHORIZATION bench;
+GRANT EXECUTE ON FUNCTION pgstattuple(regclass) TO bench;
+SET ROLE bench;
+CREATE TABLE records(tenant int NOT NULL, id int NOT NULL, stamp int NOT NULL, amount int NOT NULL, payload text NOT NULL, PRIMARY KEY(tenant,id));
+INSERT INTO records SELECT t,i,i/4,i%1000,repeat('x',96)
+FROM (VALUES (1,200000),(2,100),(3,9900)) AS sizes(t,n)
+CROSS JOIN LATERAL generate_series(1,n) AS g(i);
+ALTER TABLE records ALTER COLUMN tenant SET STATISTICS 500;
+VACUUM ANALYZE records;
+SELECT tenant,count(*) FROM records GROUP BY tenant ORDER BY tenant;
+SELECT n_distinct,most_common_freqs FROM pg_stats WHERE schemaname='bench' AND tablename='records' AND attname='tenant';
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) SELECT stamp,id,amount FROM records WHERE tenant=1 ORDER BY stamp,id LIMIT 50;
+CREATE INDEX page ON records(tenant,stamp,id) INCLUDE(amount);
+SELECT pg_relation_size('page') AS page_index_bytes;
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) SELECT stamp,id,amount FROM records WHERE tenant=1 ORDER BY stamp,id LIMIT 50;
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) SELECT stamp,id,amount FROM records WHERE tenant=2 ORDER BY stamp,id LIMIT 50;
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) SELECT * FROM records WHERE tenant=2;
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) SELECT * FROM records WHERE tenant=1;
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) SELECT * FROM records WHERE tenant=1 AND id=137;
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) SELECT stamp,id,amount FROM records WHERE tenant=1 ORDER BY stamp,id OFFSET 150000 LIMIT 50;
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) SELECT stamp,id,amount FROM records WHERE tenant=1 AND (stamp,id)>(37500,150000) ORDER BY stamp,id LIMIT 50;
+CREATE TABLE edits(id int PRIMARY KEY, rev int) WITH (autovacuum_enabled=false);
+INSERT INTO edits SELECT i,0 FROM generate_series(1,5000) i;
+CREATE TABLE ingest(id int PRIMARY KEY, value int);
+CREATE TABLE plain(id int PRIMARY KEY, value int);
+CREATE INDEX ingest_value ON ingest(value);
+CREATE TABLE orders(id int PRIMARY KEY, version int NOT NULL);
+INSERT INTO orders VALUES(1,0),(2,0);

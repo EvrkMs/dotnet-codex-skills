@@ -1,0 +1,15 @@
+SHOW server_version;
+CREATE ROLE worker LOGIN;
+CREATE SCHEMA demo AUTHORIZATION worker;
+ALTER ROLE worker SET search_path=demo;
+SET ROLE worker;
+SET search_path=demo;
+CREATE TABLE receipts(tenant int, op text, amount int CHECK(amount>0), result bigint GENERATED ALWAYS AS IDENTITY, PRIMARY KEY(tenant,op), UNIQUE(result));
+CREATE TABLE ledger(id bigint PRIMARY KEY REFERENCES receipts(result), amount int NOT NULL);
+CREATE TABLE outbox(id bigint PRIMARY KEY REFERENCES ledger(id), amount int NOT NULL, sent boolean DEFAULT false);
+CREATE TABLE inbox(consumer text,id bigint,PRIMARY KEY(consumer,id));
+CREATE TABLE totals(consumer text PRIMARY KEY,amount int);
+CREATE TABLE reservations(op text PRIMARY KEY, units int CHECK(units>0), state text CHECK(state IN ('held','released')));
+CREATE TABLE capacity(id int PRIMARY KEY, available int NOT NULL CHECK(available>=0));
+INSERT INTO capacity VALUES(1,10);
+CREATE TABLE provider_calls(op text NOT NULL, outcome text NOT NULL CHECK(outcome IN ('unknown','refused','confirmed')));
