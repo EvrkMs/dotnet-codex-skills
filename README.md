@@ -1,33 +1,45 @@
 # .NET skills for Codex
 
-22 навыка для разработки на C# и ASP.NET Core. В комплект входят справочники и воспроизводимые примеры для архитектурных проверок, IL/JIT, многопоточности, PostgreSQL, идемпотентности и выпуска приложений.
+**English** · [Русский](README.ru.md) · [Sources](SOURCES.md) · [Validation](VALIDATION.md) · [Changelog](CHANGELOG.md)
 
-## Установка
+22 Codex skills for C# and ASP.NET Core. Use them to review a module boundary, inspect the code a JIT actually emitted, or test what happens when a worker crashes after committing a transaction. The collection includes runnable .NET 10 examples and reference material in English and Russian.
 
-Скопируйте нужные каталоги из [.agents/skills](.agents/skills) в папку `.agents/skills` своего проекта или в `~/.codex/skills` для всех проектов. Копируйте навык целиком вместе с `SKILL.md` и справочниками. Перед заменой существующего навыка сравните версии. Для проекта можно перенести подходящие правила выбора из [AGENTS.md](AGENTS.md).
+## Install
 
-## Как выбрать навык
+Copy a complete directory from [.agents/skills](.agents/skills) into your project's `.agents/skills/` or your user directory `~/.codex/skills/`. Keep its `SKILL.md`, references and scripts together. Compare existing versions before replacing them. For the full set, merge the relevant selection rules from [AGENTS.md](AGENTS.md) into your project instructions.
 
-| Задача | Навыки |
+## Try a question
+
+- “Can two modules in one assembly accidentally bypass our dependency test?” Start with [architecture tests](.agents/skills/dotnet-architecture-testing/references/guide.md).
+- “Why is my bounded channel retaining extra buffers?” See [concurrency](.agents/skills/dotnet-concurrency/references/guide.md).
+- “The client lost the response after commit. Can I retry?” Follow the [failure matrix](.agents/skills/dotnet-resilience/references/guide.md).
+
+## Skill directory
+
+| Task | Skills |
 |---|---|
-| Границы модулей, владение данными и проверки зависимостей | architecture, modular-monolith-rules, dotnet-architecture-testing |
-| Код C#, рефакторинг и совместимость | csharp-expert, csharp-code-standards, csharp-refactoring, dotnet-breaking-changes |
-| Библиотеки и веб-приложения | dotnet-bcl-review, aspnet-core, aspnet-api-review |
-| IL, JIT, производительность и измерения | csharp-runtime-internals, analyzing-dotnet-performance, dotnet-optimization-review, microbenchmarking |
-| Конкурентность, диагностика и восстановление | dotnet-concurrency, dotnet-diagnostics, dotnet-resilience |
-| Базы данных, безопасность и тестирование | dotnet-postgres, dotnet-security, dotnet-testing |
-| Сборка и обновление платформы | msbuild, migrate-dotnet10-to-dotnet11 |
+| Architecture and module boundaries | [architecture](.agents/skills/architecture/SKILL.md), [modular-monolith-rules](.agents/skills/modular-monolith-rules/SKILL.md), [dotnet-architecture-testing](.agents/skills/dotnet-architecture-testing/SKILL.md) |
+| C# language, conventions and compatibility | [csharp-expert](.agents/skills/csharp-expert/SKILL.md), [csharp-code-standards](.agents/skills/csharp-code-standards/SKILL.md), [csharp-refactoring](.agents/skills/csharp-refactoring/SKILL.md), [dotnet-breaking-changes](.agents/skills/dotnet-breaking-changes/SKILL.md) |
+| Standard library and web APIs | [dotnet-bcl-review](.agents/skills/dotnet-bcl-review/SKILL.md), [aspnet-core](.agents/skills/aspnet-core/SKILL.md), [aspnet-api-review](.agents/skills/aspnet-api-review/SKILL.md) |
+| IL, JIT and performance | [csharp-runtime-internals](.agents/skills/csharp-runtime-internals/SKILL.md), [analyzing-dotnet-performance](.agents/skills/analyzing-dotnet-performance/SKILL.md), [dotnet-optimization-review](.agents/skills/dotnet-optimization-review/SKILL.md), [microbenchmarking](.agents/skills/microbenchmarking/SKILL.md) |
+| Concurrency, diagnostics and recovery | [dotnet-concurrency](.agents/skills/dotnet-concurrency/SKILL.md), [dotnet-diagnostics](.agents/skills/dotnet-diagnostics/SKILL.md), [dotnet-resilience](.agents/skills/dotnet-resilience/SKILL.md) |
+| Data, security and testing | [dotnet-postgres](.agents/skills/dotnet-postgres/SKILL.md), [dotnet-security](.agents/skills/dotnet-security/SKILL.md), [dotnet-testing](.agents/skills/dotnet-testing/SKILL.md) |
+| Builds and upgrades | [msbuild](.agents/skills/msbuild/SKILL.md), [migrate-dotnet10-to-dotnet11](.agents/skills/migrate-dotnet10-to-dotnet11/SKILL.md) |
 
-## Примеры
+## What was checked
 
-- [Проверки архитектуры](.agents/skills/dotnet-architecture-testing/references/guide.md)
-- [Память, синхронизация и очереди](.agents/skills/dotnet-concurrency/references/guide.md)
-- [Идемпотентность и восстановление](.agents/skills/dotnet-resilience/references/guide.md)
-- [Измерения PostgreSQL](.agents/skills/dotnet-postgres/references/performance/guide.md)
-- [Проверка выпуска](.agents/skills/dotnet-security/references/delivery/guide.md)
+The collection combines 13 project-authored skills, six adaptations and three unchanged imports. [Sources and licenses](SOURCES.md) lists the upstream revisions used for comparison.
 
-Стенды рассчитаны на Linux, Bash и локальный Docker. Некоторые скачивают пакеты NuGet и образы. Изучите скрипт перед запуском. Используйте изолированное окружение и синтетические данные. Настройки тестовой БД не предназначены для рабочего сервера.
+In two recorded routing runs, all **68 prompts** matched the expected skill sets in both project and global contexts. The model was explicitly asked to choose skills. The prompts were batched. These scores do not measure automatic activation or task completion.
 
-## Источники и лицензии
+Separate experiments covered IL and native code, allocation, concurrency, PostgreSQL plans, recovery and release checks. One finding from the recovery lab was that a consumer received an event twice after a crash, but applied its effect once.
 
-В набор входят адаптированные материалы [dotnet/skills](https://github.com/dotnet/skills) с [лицензией MIT](LICENSE-dotnet-skills.txt) и [aspnet-core](https://github.com/openai/skills/tree/main/skills/.curated/aspnet-core) с [лицензией Apache 2.0](.agents/skills/aspnet-core/LICENSE.txt). В aspnet-core уточнено описание, из публичного комплекта исключена иконка. Лицензии отдельных компонентов сохранены.
+## Run a lab
+
+From a checkout on Linux with Bash, tar and Docker, you can run the recovery lab.
+
+```bash
+bash .agents/skills/dotnet-resilience/references/lab/run.sh
+```
+
+Read the script first. Some labs download images and NuGet packages. They use synthetic data and disposable containers. Keep their database authentication settings out of production. [Validation](VALIDATION.md) includes commands, measurements, negative controls and known limits.

@@ -1,0 +1,68 @@
+analyzing-dotnet-performance|Просканируй весь C# проект на типовые проблемы производительности.
+architecture|Что лучше для нового SaaS с тремя разработчиками — монолит или сервисы?
+aspnet-api-review|Почему мой Minimal API даёт 302 вместо 401 при cookie?
+aspnet-core|Как выбрать модель рендеринга для Razor Components?
+csharp-code-standards|Как назвать и организовать классы команды в C#?
+csharp-expert|Как работает разрешение перегрузок C# для литерала default?
+csharp-refactoring|Вынеси приватный метод C# без изменения поведения.
+csharp-runtime-internals|Почему ldobj появляется в IL при передаче структуры через in?
+dotnet-bcl-review|Как выбрать между ToLookup и GroupBy?
+dotnet-optimization-review|Окупается ли FrozenDictionary для редко читаемых снимков?
+microbenchmarking|Подготовь сравнение двух реализаций через BenchmarkDotNet.
+modular-monolith-rules|Один модуль пишет в таблицу другого. Как разделить владение?
+dotnet-breaking-changes|Совместимо ли переименование публичного параметра NuGet для старых клиентов?
+msbuild|Почему импорт Directory.Build.targets даёт MSB4019?
+migrate-dotnet10-to-dotnet11|Составь план перехода проекта с net10.0 на net11.0.
+dotnet-security|Проведи защитное ревью изоляции арендаторов C# API.
+dotnet-testing|Напиши детерминированный тест гонки двух команд .NET.
+dotnet-postgres|Как проверить индекс и RLS с Npgsql?
+dotnet-diagnostics|Растёт очередь ThreadPool и p99 сервиса. С чего начать?
+csharp-refactoring+dotnet-testing|Выдели приватный метод и добавь тесты на регрессию.
+aspnet-api-review+dotnet-security|Спроектируй HTTP-контракт и отдельно проверь безопасность cookie.
+none|Переведи «доброе утро» на английский.
+none|Как сварить рис?
+dotnet-security|Проверь, кто освобождает нативный буфер P/Invoke при отмене и можно ли читать его после завершения вызова.
+csharp-runtime-internals|Покажи, как JIT устраняет проверки границ Span в цикле C# без unsafe.
+dotnet-security|Как безопасно обновить хеши паролей ASP.NET Core Identity при следующем входе?
+dotnet-bcl-review|Входит ли AesGcm в Microsoft.NETCore.App и какие конструкторы доступны в net10.0?
+dotnet-security|Проверь обработку недоверенного JSON в очереди .NET с неизвестными типами и дубликатами полей.
+aspnet-api-review|Почему Minimal API отвечает 400 до входа в обработчик JSON?
+dotnet-security|Проверь реальные привилегии контейнера ASP.NET Core и доступ приложения к секретам.
+dotnet-diagnostics|Почему в контейнере .NET растёт RSS при стабильном размере управляемой кучи?
+dotnet-security|Проверь доверие к источникам NuGet и охват транзитивных зависимостей аудитом.
+msbuild|После изменения Directory.Build.props сборка падает с MSB4019 при restore. Найди причину.
+dotnet-security|Сопоставь результаты проверки доступа в .NET с ASVS 5.0.0 и перечисли недостающие доказательства.
+security-threat-model|Составь модель угроз репозитория ASP.NET Core с границами доверия и активами.
+dotnet-postgres|Проверь изоляцию RLS после возврата соединения Npgsql в пул.
+dotnet-security+dotnet-testing|Проведи ревью отзыва прав в .NET и отдельно напиши регрессионный тест отказа без записи.
+dotnet-architecture-testing|Добавь тест, запрещающий ссылку между модулями даже при отсутствии вызовов.
+dotnet-architecture-testing|Как автоматически проверять циклы пространств имён двух модулей внутри одной сборки в CI?
+dotnet-architecture-testing|Напиши архитектурный тест, который ловит IQueryable внутри публичного DTO модуля.
+dotnet-architecture-testing|Сравни NetArchTest и ArchUnitNET для проверки зависимости Domain от Infrastructure.
+dotnet-architecture-testing|Сделай правило Roslyn, которое останавливает сборку при обращении к реализации другого модуля.
+dotnet-architecture-testing|Почему после переименования namespace тест границ модулей остаётся зелёным?
+dotnet-concurrency|Как безопасно опубликовать неизменяемый снимок настроек для параллельных читателей в C#?
+dotnet-concurrency|Проверь корректность CAS-цикла на Interlocked.CompareExchange с повторным использованием старого объекта.
+dotnet-concurrency|В коде C# один путь использует lock на System.Threading.Lock, другой Monitor на том же объекте. Есть ли взаимное исключение?
+dotnet-concurrency|Как избежать двойного Release после отмены SemaphoreSlim.WaitAsync?
+dotnet-concurrency|Спроектируй ограничение числа ожидающих производителей и обработчиков Channel в .NET при остановке сервиса.
+dotnet-concurrency|Почему фабрика ConcurrentDictionary.GetOrAdd выполняется дважды и как разделить работу между запросами?
+dotnet-concurrency|Как исключить перенос изменяемого состояния запроса через ExecutionContext в фоновые задачи .NET?
+csharp-runtime-internals|Покажи только IL и машинный код JIT для Interlocked.Increment с возвращаемым значением и без него.
+dotnet-testing|Напиши детерминированный регрессионный тест на отмену ожидающего обработчика C# без задержек.
+dotnet-diagnostics|Сервис .NET уже завис в production. Какие стеки и счётчики собрать для диагностики?
+microbenchmarking|Сравни lock и Interlocked в BenchmarkDotNet с MemoryDiagnoser.
+dotnet-postgres|Как согласовать две конкурентные транзакции PostgreSQL при обновлении одной строки в Npgsql?
+dotnet-resilience|Как повторить команду .NET после потери ответа при commit без повторного списания?
+dotnet-resilience|Спроектируй обработку повторной доставки Outbox с Inbox в модульном монолите C#.
+dotnet-resilience|Как настроить общий бюджет времени, backoff с jitter и circuit breaker в .NET для внешнего API?
+dotnet-resilience|Нужна ли Saga для независимых владельцев данных и как повторять компенсацию после падения процесса?
+dotnet-resilience|Как завершать .NET worker с сохранением незавершённых долговечных заданий и восстанавливаться после рестарта?
+dotnet-postgres|Разбери EXPLAIN ANALYZE с BUFFERS и перекос планов между крупными и малыми арендаторами в Npgsql.
+dotnet-postgres|Что мешает VACUUM удалить старые версии строк PostgreSQL при долгой транзакции?
+dotnet-postgres|Сравни массовую вставку через NpgsqlBatch и binary COPY с дополнительным индексом.
+dotnet-security|Проверь изоляцию полномочий сборки и публикации .NET и проверку digest при продвижении артефакта CI/CD.
+dotnet-security|Как проверить provenance, подпись и источник .NET-артефакта перед выпуском?
+dotnet-concurrency|Как ограничить ожидающих писателей Channel внутри одного процесса .NET?
+dotnet-architecture-testing|Добавь архитектурный тест границ модулей в сборку C#.
+msbuild|Ошибка MSB4019 при импорте targets в CI. Разбери binlog.
