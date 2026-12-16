@@ -26,9 +26,19 @@ Copy a complete directory from [.agents/skills](.agents/skills) into your projec
 | Data, security and testing | [dotnet-postgres](.agents/skills/dotnet-postgres/SKILL.md), [dotnet-security](.agents/skills/dotnet-security/SKILL.md), [dotnet-testing](.agents/skills/dotnet-testing/SKILL.md) |
 | Builds and upgrades | [msbuild](.agents/skills/msbuild/SKILL.md), [migrate-dotnet10-to-dotnet11](.agents/skills/migrate-dotnet10-to-dotnet11/SKILL.md) |
 
-## What was checked
+## Third-party skills included
 
-The collection combines 13 project-authored skills, six adaptations and three unchanged imports. [Sources and licenses](SOURCES.md) lists the upstream revisions used for comparison.
+This repository ships nine skills from three upstream projects alongside 13 skills developed here. The nine are already in the collection. No separate download is required.
+
+| Upstream project | Adapted here | Included unchanged |
+|---|---|---|
+| [dotnet/skills](https://github.com/dotnet/skills) | `analyzing-dotnet-performance`, `microbenchmarking`, `csharp-expert`, `csharp-refactoring` | `dotnet-breaking-changes`, `msbuild`, `migrate-dotnet10-to-dotnet11` |
+| [managedcode/dotnet-skills](https://github.com/managedcode/dotnet-skills) | `architecture` | — |
+| [openai/skills](https://github.com/openai/skills) | `aspnet-core` | — |
+
+See [Sources and licenses](SOURCES.md) for individual source links, comparison revisions and license notices.
+
+## What was checked
 
 In two recorded routing runs, all **68 prompts** matched the expected skill sets in both project and global contexts. The model was explicitly asked to choose skills. The prompts were batched. These scores do not measure automatic activation or task completion.
 

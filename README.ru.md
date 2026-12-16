@@ -26,9 +26,19 @@
 | Данные, безопасность и тесты | [dotnet-postgres](.agents/skills/dotnet-postgres/SKILL.md), [dotnet-security](.agents/skills/dotnet-security/SKILL.md), [dotnet-testing](.agents/skills/dotnet-testing/SKILL.md) |
 | Сборка и обновление платформы | [msbuild](.agents/skills/msbuild/SKILL.md), [migrate-dotnet10-to-dotnet11](.agents/skills/migrate-dotnet10-to-dotnet11/SKILL.md) |
 
-## Что проверили
+## Какие сторонние навыки вошли в набор
 
-В проекте разработали 13 навыков, адаптировали шесть и взяли три без изменений. В [перечне источников и лицензий](SOURCES.md) указаны ревизии, с которыми сравнивали файлы.
+Вместе с 13 навыками, разработанными в этом проекте, мы опубликовали девять навыков из трёх других проектов. Все девять уже входят в комплект. Скачивать их отдельно не нужно.
+
+| Исходный проект | Адаптировали | Включили без изменений |
+|---|---|---|
+| [dotnet/skills](https://github.com/dotnet/skills) | `analyzing-dotnet-performance`, `microbenchmarking`, `csharp-expert`, `csharp-refactoring` | `dotnet-breaking-changes`, `msbuild`, `migrate-dotnet10-to-dotnet11` |
+| [managedcode/dotnet-skills](https://github.com/managedcode/dotnet-skills) | `architecture` | — |
+| [openai/skills](https://github.com/openai/skills) | `aspnet-core` | — |
+
+В [перечне источников и лицензий](SOURCES.md) есть ссылки на каждый исходный навык, ревизии для сверки и тексты лицензий.
+
+## Что проверили
 
 В двух прогонах все **68 запросов** дали ожидаемые наборы навыков и в проекте, и вне него. Модель получала запросы одним пакетом с явным заданием выбрать навыки. Эти результаты не измеряют автоматическую активацию и качество выполнения самих задач.
 
