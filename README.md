@@ -55,3 +55,9 @@ bash .agents/skills/dotnet-resilience/references/lab/run.sh
 ```
 
 Read the script first. Some labs download images and NuGet packages. They use synthetic data and disposable containers. Keep their database authentication settings out of production. [Validation](VALIDATION.md) includes commands, measurements, negative controls and known limits.
+
+## License
+
+You may use these skills for personal and commercial projects. The [MIT License](LICENSE) lets you copy, modify and distribute original project skills, guides and labs. Include the copyright and permission notices when sharing copies or substantial portions.
+
+For third-party skills, keep the applicable [upstream notices](SOURCES.md). This includes the [Apache 2.0 license for aspnet-core](.agents/skills/aspnet-core/LICENSE.txt). Mark modified Apache-licensed files when redistributing them.

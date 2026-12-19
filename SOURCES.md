@@ -4,9 +4,9 @@
 
 ## Project-authored · Разработаны в проекте
 
-These 13 skill packages were assembled for this project. Their guides cite technical references. Authorship of a guide does not imply ownership of the referenced APIs, packages or external publications.
+These 21 skill packages were assembled for this project. Their guides cite technical references. Authorship of a guide does not imply ownership of the referenced APIs, packages or external publications.
 
-В проекте созданы 13 пакетов. Ссылки в справочниках ведут к технической документации и первичным материалам. Внешние библиотеки и публикации сохраняют свои условия использования.
+В проекте создан 21 пакет. Ссылки в справочниках ведут к технической документации и первичным материалам. Внешние библиотеки и публикации сохраняют свои условия использования.
 
 - [modular-monolith-rules](.agents/skills/modular-monolith-rules/SKILL.md)
 - [dotnet-architecture-testing](.agents/skills/dotnet-architecture-testing/SKILL.md)
@@ -21,6 +21,15 @@ These 13 skill packages were assembled for this project. Their guides cite techn
 - [dotnet-postgres](.agents/skills/dotnet-postgres/SKILL.md)
 - [dotnet-security](.agents/skills/dotnet-security/SKILL.md)
 - [dotnet-testing](.agents/skills/dotnet-testing/SKILL.md)
+
+- [avalonia-accessibility](.agents/skills/avalonia-accessibility/SKILL.md)
+- [avalonia-architecture](.agents/skills/avalonia-architecture/SKILL.md)
+- [avalonia-deployment](.agents/skills/avalonia-deployment/SKILL.md)
+- [avalonia-performance](.agents/skills/avalonia-performance/SKILL.md)
+- [avalonia-platforms](.agents/skills/avalonia-platforms/SKILL.md)
+- [avalonia-testing](.agents/skills/avalonia-testing/SKILL.md)
+- [avalonia-threading](.agents/skills/avalonia-threading/SKILL.md)
+- [avalonia-ui](.agents/skills/avalonia-ui/SKILL.md)
 
 ## Upstream packages · Сторонние навыки
 
@@ -815,9 +824,9 @@ Links after a source point to the files that cite it. “Research notes” marks
 
 ## License scope · Область действия лицензий
 
-The listed licenses cover their respective components. This inventory does not assign a blanket license to the collection.
+The [MIT License](LICENSE) covers original project content and our changes. Upstream components retain their licenses and notices as listed above.
 
-Указанные лицензии относятся к соответствующим компонентам. Единая лицензия для всего набора не назначена.
+[Лицензия MIT](LICENSE) распространяется на авторские материалы проекта и наши изменения. Для сторонних компонентов сохраняются указанные выше лицензии и уведомления.
 
 ## Avalonia 12.2.2
 
