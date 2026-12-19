@@ -2,7 +2,9 @@
 
 **English** · [Русский](README.ru.md) · [Sources](SOURCES.md) · [Validation](VALIDATION.md) · [Changelog](CHANGELOG.md)
 
-22 Codex skills for C# and ASP.NET Core. Use them to review a module boundary, inspect the code a JIT actually emitted, or test what happens when a worker crashes after committing a transaction. The collection includes runnable .NET 10 examples and reference material in English and Russian.
+30 Codex skills for C#, ASP.NET Core and Avalonia. Use them to review a module boundary, inspect the code a JIT actually emitted, or test what happens when a worker crashes after committing a transaction. The collection includes runnable .NET 10 examples and reference material in English and Russian.
+
+Eight Avalonia skills cover AXAML, MVVM, threading, performance, platform integration, testing, deployment and accessibility. [Lab and audit in Russian](validation/avalonia/AUDIT.md)
 
 ## Install
 

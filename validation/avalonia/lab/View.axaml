@@ -1,0 +1,9 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:lab="using:Lab" x:Class="Lab.View" x:DataType="lab:Model">
+ <StackPanel>
+  <TextBlock Name="Fast" Text="{CompiledBinding Caption}"/>
+  <TextBlock Name="Dynamic" Text="{ReflectionBinding Caption}"/>
+  <Button Name="Go" AutomationProperties.Name="Run" Content="Run"/>
+ </StackPanel>
+</UserControl>

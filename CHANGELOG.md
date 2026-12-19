@@ -15,3 +15,7 @@
 `fcb89f4` · 22 skills, selection guidance and isolated lab scripts. The collection includes work completed before publication. Earlier routing corrections are documented in [Validation](VALIDATION.md).
 
 Первый коммит объединил 22 навыка, правила выбора и скрипты стендов. Разработка и исправление конфликтов начались до публикации. Их результаты описаны в [отчёте](VALIDATION.md).
+
+## Avalonia 12.2.2
+
+Added eight skills and Linux labs for IL, JIT, allocations, X11, software rendering and Native AOT. Добавлены восемь навыков и воспроизводимые стенды Avalonia.

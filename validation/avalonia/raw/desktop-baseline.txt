@@ -1,0 +1,51 @@
+AOT=false
+  Determining projects to restore...
+  Restored /tmp/desktop/Desktop.csproj (in 5.79 sec).
+/tmp/desktop/Program.cs(12,12): warning AVA2003: ApplicationLifetime is cast to 'IClassicDesktopStyleApplicationLifetime' without a type check. The lifetime may be null (designer previewer, unit tests, setup without a lifetime) or of another type (mobile, browser). Use pattern matching and handle the other cases. [/tmp/desktop/Desktop.csproj]
+  Desktop -> /tmp/desktop/bin/Release/net10.0/linux-x64/Desktop.dll
+  Desktop -> /tmp/out-false/
+106187511	/tmp/out-false
+window 10 rss 178659328
+last True
+
+real	0m2.112s
+user	0m1.342s
+sys	0m0.296s
+window 10 rss 167784448
+last True
+
+real	0m1.545s
+user	0m1.330s
+sys	0m0.208s
+window 10 rss 167243776
+last True
+
+real	0m1.425s
+user	0m1.259s
+sys	0m0.168s
+AOT=true
+  Determining projects to restore...
+  Restored /tmp/desktop/Desktop.csproj (in 4.4 sec).
+/tmp/desktop/Program.cs(12,12): warning AVA2003: ApplicationLifetime is cast to 'IClassicDesktopStyleApplicationLifetime' without a type check. The lifetime may be null (designer previewer, unit tests, setup without a lifetime) or of another type (mobile, browser). Use pattern matching and handle the other cases. [/tmp/desktop/Desktop.csproj]
+  Desktop -> /tmp/desktop/bin/Release/net10.0/linux-x64/Desktop.dll
+  Generating native code
+  Desktop -> /tmp/out-true/
+33855280	/tmp/out-true
+window 10 rss 117792768
+last True
+
+real	0m0.153s
+user	0m0.081s
+sys	0m0.044s
+window 10 rss 117637120
+last True
+
+real	0m0.144s
+user	0m0.058s
+sys	0m0.057s
+window 10 rss 117518336
+last True
+
+real	0m0.148s
+user	0m0.068s
+sys	0m0.055s

@@ -107,3 +107,7 @@ The offset scan visited 150,050 index entries versus 50 for the cursor query. A 
 The recovery fixture simulates the provider and acknowledgement gap. No real broker, external payment, production database, hosted CI runner, signing service or deployment was used. The release lab checks local byte identity. Trusted provenance, registry permissions and real rollback still require provider-specific verification.
 
 Внешний участник и потеря подтверждения смоделированы. Реальный брокер, производственная БД, инфраструктура CI, подписи и развёртывание не проверялись. Сравнение контрольных сумм внутри одного выпуска не подтверждает происхождение артефакта.
+
+## Avalonia
+
+[Runtime measurements](validation/avalonia/RUNTIME.md) · [Rendering](validation/avalonia/RENDER.md) · [Audit](validation/avalonia/AUDIT.md). Both 102-question rounds used an expanded environment with 12 additional React skills. Linux X11 via Xvfb and Headless were tested. Other operating systems and hardware GPU rendering remain unverified.

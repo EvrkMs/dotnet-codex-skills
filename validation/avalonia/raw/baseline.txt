@@ -1,0 +1,249 @@
+  Determining projects to restore...
+  Restored /tmp/lab/Lab.csproj (in 350 ms).
+  Lab -> /tmp/lab/bin/Release/net10.0/Lab.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.94
+mode 0
+10.0.15
+sample fresh 0 27.34 24.00
+sample fresh 1 28.49 24.00
+sample fresh 2 30.23 24.00
+sample fresh 3 30.99 24.00
+sample fresh 4 29.37 24.00
+sample cached 0 8.92 0.00
+sample cached 1 9.85 0.00
+sample cached 2 11.62 0.00
+sample cached 3 11.85 0.00
+sample cached 4 11.46 0.00
+sample box 0 37.58 24.00
+sample box 1 34.50 24.00
+sample box 2 31.88 24.00
+sample box 3 31.46 24.00
+sample box 4 31.88 24.00
+sample preboxed 0 6.50 0.00
+sample preboxed 1 7.33 0.00
+sample preboxed 2 6.50 0.00
+sample preboxed 3 6.49 0.00
+sample preboxed 4 6.49 0.00
+sample closure 0 34.98 88.00
+sample closure 1 39.94 88.00
+sample closure 2 56.24 88.00
+sample closure 3 45.47 88.00
+sample closure 4 39.44 88.00
+sample static 0 11.38 0.00
+sample static 1 12.04 0.00
+sample static 2 14.32 0.00
+sample static 3 13.38 0.00
+sample static 4 13.38 0.00
+checksum 1200060000 1
+sample Fast 0 468.70 112.00
+sample Fast 1 392.24 112.00
+sample Fast 2 543.28 112.00
+sample Fast 3 483.89 112.00
+sample Fast 4 531.73 112.00
+sample Dynamic 0 495.19 152.00
+sample Dynamic 1 552.98 152.00
+sample Dynamic 2 579.20 152.00
+sample Dynamic 3 501.38 152.00
+sample Dynamic 4 530.18 152.00
+retain True False heap 796560 rss 84742144 collections 9 3 2
+IL Box 7E09000004028C330000016F0F0000062A
+IL Capture 731D00000625027D13000004FE061E000006733000000A800A0000042A
+; Assembly listing for method Lab.Program:Box(int) (FullOpts)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; FullOpts code
+; optimized code
+; rsp based frame
+; partially interruptible
+; No PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbx
+       mov      ebx, edi
+
+G_M000_IG02:                ;; offset=0x0003
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      dword ptr [rax+0x08], ebx
+       mov      rsi, rax
+       mov      rdi, ADDR
+       mov      rdi, gword ptr [rdi]
+       call     [Lab.Cmd:Execute(System.Object):this]
+       nop
+
+G_M000_IG03:                ;; offset=0x002C
+       pop      rbx
+       ret
+
+; Total bytes of code 46
+
+; Assembly listing for method Lab.Program:Capture(int) (FullOpts)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; FullOpts code
+; optimized code
+; rsp based frame
+; partially interruptible
+; No PGO data
+; 1 inlinees with PGO data; 2 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+       push     r15
+       push     rbx
+       push     rax
+       mov      ebx, edi
+
+G_M000_IG02:                ;; offset=0x0006
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      r15, rax
+       mov      dword ptr [r15+0x08], ebx
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      rbx, rax
+       lea      rdi, bword ptr [rbx+0x08]
+       mov      rsi, r15
+       call     CORINFO_HELP_ASSIGN_REF
+       mov      rdi, ADDR
+       mov      qword ptr [rbx+0x18], rdi
+       mov      rdi, ADDR
+       mov      rsi, rbx
+       call     CORINFO_HELP_ASSIGN_REF
+       nop
+
+G_M000_IG03:                ;; offset=0x005B
+       add      rsp, 8
+       pop      rbx
+       pop      r15
+       ret
+
+; Total bytes of code 99
+
+mode 1
+10.0.15
+sample fresh 0 37.89 24.00
+sample fresh 1 38.14 24.00
+sample fresh 2 38.81 24.00
+sample fresh 3 45.06 24.00
+sample fresh 4 37.35 24.00
+sample cached 0 16.14 0.00
+sample cached 1 15.32 0.00
+sample cached 2 16.54 0.00
+sample cached 3 18.49 0.00
+sample cached 4 16.81 0.00
+sample box 0 32.33 24.00
+sample box 1 74.25 24.00
+sample box 2 79.80 24.00
+sample box 3 41.94 24.00
+sample box 4 23.96 24.00
+sample preboxed 0 5.44 0.00
+sample preboxed 1 5.44 0.00
+sample preboxed 2 5.43 0.00
+sample preboxed 3 5.43 0.00
+sample preboxed 4 5.43 0.00
+sample closure 0 28.12 88.00
+sample closure 1 28.94 88.00
+sample closure 2 46.23 88.00
+sample closure 3 30.41 88.00
+sample closure 4 28.95 88.00
+sample static 0 7.52 0.00
+sample static 1 9.20 0.00
+sample static 2 9.03 0.00
+sample static 3 9.20 0.00
+sample static 4 11.56 0.00
+checksum 1200060000 1
+sample Fast 0 1620.48 112.00
+sample Fast 1 1506.27 112.00
+sample Fast 2 2384.53 112.00
+sample Fast 3 1858.42 112.00
+sample Fast 4 1817.16 112.00
+sample Dynamic 0 1362.42 152.00
+sample Dynamic 1 1315.60 152.00
+sample Dynamic 2 1291.35 152.00
+sample Dynamic 3 1327.47 152.00
+sample Dynamic 4 1309.16 152.00
+retain True False heap 772920 rss 78774272 collections 9 3 2
+IL Box 7E09000004028C330000016F0F0000062A
+IL Capture 731D00000625027D13000004FE061E000006733000000A800A0000042A
+; Assembly listing for method Lab.Program:Box(int) (Tier0)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier0 code
+; rbp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbp
+       sub      rsp, 16
+       lea      rbp, [rsp+0x10]
+       xor      eax, eax
+       mov      qword ptr [rbp-0x10], rax
+       mov      dword ptr [rbp-0x04], edi
+
+G_M000_IG02:                ;; offset=0x0013
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x10], rax
+       mov      rax, gword ptr [rbp-0x10]
+       mov      ecx, dword ptr [rbp-0x04]
+       mov      dword ptr [rax+0x08], ecx
+       mov      rsi, gword ptr [rbp-0x10]
+       mov      rax, ADDR
+       mov      rdi, gword ptr [rax]
+       cmp      dword ptr [rdi], edi
+       call     [Lab.Cmd:Execute(System.Object):this]
+       nop
+
+G_M000_IG03:                ;; offset=0x004A
+       add      rsp, 16
+       pop      rbp
+       ret
+
+; Total bytes of code 80
+
+; Assembly listing for method Lab.Program:Capture(int) (Tier0)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier0 code
+; rbp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbp
+       sub      rsp, 32
+       lea      rbp, [rsp+0x20]
+       xor      eax, eax
+       mov      qword ptr [rbp-0x10], rax
+       mov      qword ptr [rbp-0x18], rax
+       mov      dword ptr [rbp-0x04], edi
+
+G_M000_IG02:                ;; offset=0x0017
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x10], rax
+       mov      rdi, gword ptr [rbp-0x10]
+       call     [Lab.Program+<>c__DisplayClass5_0:.ctor():this]
+       mov      rax, gword ptr [rbp-0x10]
+       mov      ecx, dword ptr [rbp-0x04]
+       mov      dword ptr [rax+0x08], ecx
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x18], rax
+       mov      rdi, gword ptr [rbp-0x18]
+       mov      rsi, gword ptr [rbp-0x10]
+       mov      rdx, ADDR
+       call     [System.MulticastDelegate:CtorClosed(System.Object,nint):this]
+       mov      rsi, gword ptr [rbp-0x18]
+       mov      rdi, ADDR
+       call     CORINFO_HELP_ASSIGN_REF
+       nop
+
+G_M000_IG03:                ;; offset=0x007D
+       add      rsp, 32
+       pop      rbp
+       ret
+
+; Total bytes of code 131

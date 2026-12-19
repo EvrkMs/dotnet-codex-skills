@@ -1,0 +1,16 @@
+avalonia-ui|Почему в Avalonia AXAML стиль не меняет цвет и как исправить binding внутри DataTemplate?
+avalonia-architecture|Предложи DI и навигацию MVVM для Avalonia с двумя окнами и мобильным хостом.
+avalonia-threading|Исправь гонку старого ответа после закрытия окна Avalonia через Dispatcher.
+avalonia-performance|Измерь выделения памяти Skia и стоимость виртуализации ListBox в Avalonia.
+avalonia-platforms|Как адаптировать файловые диалоги Avalonia под Android, macOS и Linux Wayland?
+avalonia-testing|Напиши только Avalonia.Headless тест устаревшего ответа UI, без исправления продукта.
+avalonia-deployment|Сравни публикацию Avalonia Native AOT и self-contained JIT, trimming и размер пакета.
+avalonia-accessibility|Проверь AutomationPeer и клавиатурную доступность Avalonia для экранного диктора.
+csharp-runtime-internals|Покажи только IL упаковки int в object для ICommand.Execute без измерений UI.
+dotnet-concurrency|Как синхронизировать общий словарь C# в фоновом сервисе без UI?
+msbuild|Разбери MSB4019 импорта targets в проекте Avalonia по binlog.
+react-accessibility|Исправь фокус в React диалоге веб-приложения.
+avalonia-ui+avalonia-testing|Исправь AXAML привязку Avalonia и отдельно напиши комплект Headless тестов.
+avalonia-accessibility+react-accessibility|Проведи два независимых аудита доступности React и Avalonia.
+none|Сколько секунд в пяти минутах?
+none|Предложи кличку для щенка.

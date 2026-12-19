@@ -818,3 +818,7 @@ Links after a source point to the files that cite it. “Research notes” marks
 The listed licenses cover their respective components. This inventory does not assign a blanket license to the collection.
 
 Указанные лицензии относятся к соответствующим компонентам. Единая лицензия для всего набора не назначена.
+
+## Avalonia 12.2.2
+
+[Platform matrix](https://docs.avaloniaui.net/docs/supported-platforms) · [Source comparisons and licensing](validation/avalonia/AUDIT.md) · [Layout and threading sources](validation/avalonia/RENDER.md). The eight skills are original. No third-party skill files were copied.

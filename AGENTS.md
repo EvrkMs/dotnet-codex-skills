@@ -24,3 +24,15 @@ Record reproducible findings during investigations. Keep raw data separate, avoi
 
 For mixed requests select by outcome, not by keywords. A deterministic race test belongs to dotnet-testing. Diagnosis of a running hang belongs to dotnet-diagnostics. Database isolation belongs to dotnet-postgres. Review of authority across layers belongs to dotnet-security. Combine specialists only for independent deliverables. For unrelated questions select no project specialist.
 
+
+## Avalonia
+
+
+- avalonia-ui — Implement or debug Avalonia AXAML controls, styles, themes, templates and binding paths. Exclude app composition, accessibility reviews and performance measurements.
+- avalonia-architecture — Design Avalonia MVVM composition, DI scopes, commands, navigation and lifetime across windows and single-view hosts. Exclude general backend architecture.
+- avalonia-threading — Resolve Avalonia UI dispatcher affinity, async command ordering, cancellation and stale completions. Exclude plain .NET synchronization and test-only tasks.
+- avalonia-performance — Measure Avalonia frame cost, layout, virtualization, Skia native memory, binding allocations and UI retention. Exclude isolated CLR lowering and build size comparisons.
+- avalonia-platforms — Adapt Avalonia runtime behavior to Windows, macOS, Linux X11 or Wayland, Android, iOS and browser hosts. Exclude packaging and release automation.
+- avalonia-testing — Author and review Avalonia UI tests using Headless, input simulation, visual regression or native window automation. Exclude plain .NET tests and implementing production fixes.
+- avalonia-deployment — Publish Avalonia artifacts, compare Native AOT versus JIT startup and size, check trimming, RID assets, installers and rollback. Exclude MSBuild import failures and CI trust policy.
+- avalonia-accessibility — Audit or implement Avalonia keyboard navigation, automation peers, accessible names, screen reader behavior and focus management. Exclude web WCAG work.

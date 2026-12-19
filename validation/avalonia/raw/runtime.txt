@@ -1,0 +1,597 @@
+  Determining projects to restore...
+  Restored /tmp/lab/Lab.csproj (in 286 ms).
+  Lab -> /tmp/lab/bin/Release/net10.0/Lab.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.63
+mode 0
+10.0.15
+sample fresh 0 33.09 24.00
+sample fresh 1 34.09 24.00
+sample fresh 2 73.30 24.00
+sample fresh 3 47.23 24.00
+sample fresh 4 61.44 24.00
+sample cached 0 9.65 0.00
+sample cached 1 9.48 0.00
+sample cached 2 9.47 0.00
+sample cached 3 9.48 0.00
+sample cached 4 9.47 0.00
+sample box 0 67.65 24.00
+sample box 1 72.00 24.00
+sample box 2 45.76 24.00
+sample box 3 66.92 24.00
+sample box 4 49.51 24.00
+sample preboxed 0 10.27 0.00
+sample preboxed 1 10.05 0.00
+sample preboxed 2 9.43 0.00
+sample preboxed 3 11.29 0.00
+sample preboxed 4 19.36 0.00
+sample closure 0 45.88 88.00
+sample closure 1 63.83 88.00
+sample closure 2 85.86 88.00
+sample closure 3 40.24 88.00
+sample closure 4 38.33 88.00
+sample static 0 18.37 0.00
+sample static 1 17.34 0.00
+sample static 2 18.79 0.00
+sample static 3 16.05 0.00
+sample static 4 15.89 0.00
+checksum 1200060000 1
+sample Fast 0 710.46 112.00
+sample Fast 1 699.51 112.00
+sample Fast 2 835.93 112.00
+sample Fast 3 722.12 112.00
+sample Fast 4 657.50 112.00
+sample Dynamic 0 882.06 152.00
+sample Dynamic 1 951.25 152.00
+sample Dynamic 2 921.49 152.00
+sample Dynamic 3 713.73 152.00
+sample Dynamic 4 763.80 152.00
+retain True False heap 771984 rss 84107264 collections 9 3 2
+IL Box 7E09000004028C330000016F0F0000062A
+IL Capture 731D00000625027D13000004FE061E000006733000000A800A0000042A
+; Assembly listing for method Lab.Program:Box(int) (FullOpts)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; FullOpts code
+; optimized code
+; rsp based frame
+; partially interruptible
+; No PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbx
+       mov      ebx, edi
+
+G_M000_IG02:                ;; offset=0x0003
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      dword ptr [rax+0x08], ebx
+       mov      rsi, rax
+       mov      rdi, ADDR
+       mov      rdi, gword ptr [rdi]
+       call     [Lab.Cmd:Execute(System.Object):this]
+       nop
+
+G_M000_IG03:                ;; offset=0x002C
+       pop      rbx
+       ret
+
+; Total bytes of code 46
+
+; Assembly listing for method Lab.Program:Capture(int) (FullOpts)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; FullOpts code
+; optimized code
+; rsp based frame
+; partially interruptible
+; No PGO data
+; 1 inlinees with PGO data; 2 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+       push     r15
+       push     rbx
+       push     rax
+       mov      ebx, edi
+
+G_M000_IG02:                ;; offset=0x0006
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      r15, rax
+       mov      dword ptr [r15+0x08], ebx
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      rbx, rax
+       lea      rdi, bword ptr [rbx+0x08]
+       mov      rsi, r15
+       call     CORINFO_HELP_ASSIGN_REF
+       mov      rdi, ADDR
+       mov      qword ptr [rbx+0x18], rdi
+       mov      rdi, ADDR
+       mov      rsi, rbx
+       call     CORINFO_HELP_ASSIGN_REF
+       nop
+
+G_M000_IG03:                ;; offset=0x005B
+       add      rsp, 8
+       pop      rbx
+       pop      r15
+       ret
+
+; Total bytes of code 99
+
+mode 1
+10.0.15
+sample fresh 0 46.19 24.00
+sample fresh 1 39.38 24.00
+sample fresh 2 36.97 24.00
+sample fresh 3 37.41 24.00
+sample fresh 4 32.89 24.00
+sample cached 0 15.36 0.00
+sample cached 1 15.62 0.00
+sample cached 2 13.68 0.00
+sample cached 3 13.67 0.00
+sample cached 4 13.53 0.00
+sample box 0 54.88 24.00
+sample box 1 43.30 24.00
+sample box 2 39.12 24.00
+sample box 3 40.26 24.00
+sample box 4 36.06 24.00
+sample preboxed 0 9.46 0.00
+sample preboxed 1 9.21 0.00
+sample preboxed 2 9.19 0.00
+sample preboxed 3 9.05 0.00
+sample preboxed 4 8.48 0.00
+sample closure 0 56.57 88.00
+sample closure 1 49.69 88.00
+sample closure 2 75.22 88.00
+sample closure 3 43.53 88.00
+sample closure 4 41.44 88.00
+sample static 0 12.19 0.00
+sample static 1 14.82 0.00
+sample static 2 12.83 0.00
+sample static 3 12.61 0.00
+sample static 4 12.57 0.00
+checksum 1200060000 1
+sample Fast 0 542.61 112.00
+sample Fast 1 495.72 112.00
+sample Fast 2 631.87 112.00
+sample Fast 3 515.63 112.00
+sample Fast 4 512.84 112.00
+sample Dynamic 0 652.73 152.00
+sample Dynamic 1 603.67 152.00
+sample Dynamic 2 559.09 152.00
+sample Dynamic 3 476.04 152.00
+sample Dynamic 4 473.81 152.00
+retain True False heap 764752 rss 80740352 collections 9 3 2
+IL Box 7E09000004028C330000016F0F0000062A
+IL Capture 731D00000625027D13000004FE061E000006733000000A800A0000042A
+; Assembly listing for method Lab.Program:Box(int) (Tier0)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier0 code
+; rbp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbp
+       sub      rsp, 16
+       lea      rbp, [rsp+0x10]
+       xor      eax, eax
+       mov      qword ptr [rbp-0x10], rax
+       mov      dword ptr [rbp-0x04], edi
+
+G_M000_IG02:                ;; offset=0x0013
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x10], rax
+       mov      rax, gword ptr [rbp-0x10]
+       mov      ecx, dword ptr [rbp-0x04]
+       mov      dword ptr [rax+0x08], ecx
+       mov      rsi, gword ptr [rbp-0x10]
+       mov      rax, ADDR
+       mov      rdi, gword ptr [rax]
+       cmp      dword ptr [rdi], edi
+       call     [Lab.Cmd:Execute(System.Object):this]
+       nop
+
+G_M000_IG03:                ;; offset=0x004A
+       add      rsp, 16
+       pop      rbp
+       ret
+
+; Total bytes of code 80
+
+; Assembly listing for method Lab.Program:Box(int) (Tier1)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier1 code
+; optimized code
+; rsp based frame
+; partially interruptible
+; No PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbx
+       mov      ebx, edi
+
+G_M000_IG02:                ;; offset=0x0003
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      dword ptr [rax+0x08], ebx
+       mov      rsi, rax
+       mov      rdi, ADDR
+       mov      rdi, gword ptr [rdi]
+       call     [Lab.Cmd:Execute(System.Object):this]
+       nop
+
+G_M000_IG03:                ;; offset=0x002C
+       pop      rbx
+       ret
+
+; Total bytes of code 46
+
+; Assembly listing for method Lab.Program:Capture(int) (Tier0)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier0 code
+; rbp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbp
+       sub      rsp, 32
+       lea      rbp, [rsp+0x20]
+       xor      eax, eax
+       mov      qword ptr [rbp-0x10], rax
+       mov      qword ptr [rbp-0x18], rax
+       mov      dword ptr [rbp-0x04], edi
+
+G_M000_IG02:                ;; offset=0x0017
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x10], rax
+       mov      rdi, gword ptr [rbp-0x10]
+       call     [Lab.Program+<>c__DisplayClass5_0:.ctor():this]
+       mov      rax, gword ptr [rbp-0x10]
+       mov      ecx, dword ptr [rbp-0x04]
+       mov      dword ptr [rax+0x08], ecx
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x18], rax
+       mov      rdi, gword ptr [rbp-0x18]
+       mov      rsi, gword ptr [rbp-0x10]
+       mov      rdx, ADDR
+       call     [System.MulticastDelegate:CtorClosed(System.Object,nint):this]
+       mov      rsi, gword ptr [rbp-0x18]
+       mov      rdi, ADDR
+       call     CORINFO_HELP_ASSIGN_REF
+       nop
+
+G_M000_IG03:                ;; offset=0x007D
+       add      rsp, 32
+       pop      rbp
+       ret
+
+; Total bytes of code 131
+
+; Assembly listing for method Lab.Program:Capture(int) (Tier1)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier1 code
+; optimized code
+; rsp based frame
+; partially interruptible
+; No PGO data
+; 1 inlinees with PGO data; 2 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+       push     r15
+       push     rbx
+       push     rax
+       mov      ebx, edi
+
+G_M000_IG02:                ;; offset=0x0006
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      r15, rax
+       mov      dword ptr [r15+0x08], ebx
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      rbx, rax
+       lea      rdi, bword ptr [rbx+0x08]
+       mov      rsi, r15
+       call     CORINFO_HELP_ASSIGN_REF
+       mov      rdi, ADDR
+       mov      qword ptr [rbx+0x18], rdi
+       mov      rdi, ADDR
+       mov      rsi, rbx
+       call     CORINFO_HELP_ASSIGN_REF
+       nop
+
+G_M000_IG03:                ;; offset=0x005B
+       add      rsp, 8
+       pop      rbx
+       pop      r15
+       ret
+
+; Total bytes of code 99
+
+mode 2
+10.0.15
+sample fresh 0 139.43 24.00
+sample fresh 1 113.52 24.00
+sample fresh 2 99.86 24.00
+sample fresh 3 91.19 24.00
+sample fresh 4 86.36 24.00
+sample cached 0 10.40 0.00
+sample cached 1 10.07 0.00
+sample cached 2 10.04 0.00
+sample cached 3 10.04 0.00
+sample cached 4 12.59 0.00
+sample box 0 92.34 24.00
+sample box 1 73.53 24.00
+sample box 2 58.66 24.00
+sample box 3 54.47 24.00
+sample box 4 52.57 24.00
+sample preboxed 0 16.85 0.00
+sample preboxed 1 13.70 0.00
+sample preboxed 2 13.67 0.00
+sample preboxed 3 13.71 0.00
+sample preboxed 4 12.53 0.00
+sample closure 0 61.02 88.00
+sample closure 1 44.50 88.00
+sample closure 2 72.19 88.00
+sample closure 3 44.62 88.00
+sample closure 4 43.23 88.00
+sample static 0 42.91 0.00
+sample static 1 17.57 0.00
+sample static 2 18.96 0.00
+sample static 3 14.01 0.00
+sample static 4 13.89 0.00
+checksum 1200060000 1
+sample Fast 0 442.96 112.00
+sample Fast 1 357.42 112.00
+sample Fast 2 470.31 112.00
+sample Fast 3 361.40 112.00
+sample Fast 4 356.71 112.00
+sample Dynamic 0 402.81 152.00
+sample Dynamic 1 423.03 152.00
+sample Dynamic 2 412.43 152.00
+sample Dynamic 3 435.54 152.00
+sample Dynamic 4 454.46 152.00
+retain True False heap 764704 rss 81379328 collections 9 3 2
+IL Box 7E09000004028C330000016F0F0000062A
+IL Capture 731D00000625027D13000004FE061E000006733000000A800A0000042A
+; Assembly listing for method Lab.Program:Box(int) (Tier0)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier0 code
+; rbp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbp
+       sub      rsp, 16
+       lea      rbp, [rsp+0x10]
+       xor      eax, eax
+       mov      qword ptr [rbp-0x10], rax
+       mov      dword ptr [rbp-0x04], edi
+
+G_M000_IG02:                ;; offset=0x0013
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x10], rax
+       mov      rax, gword ptr [rbp-0x10]
+       mov      ecx, dword ptr [rbp-0x04]
+       mov      dword ptr [rax+0x08], ecx
+       mov      rsi, gword ptr [rbp-0x10]
+       mov      rax, ADDR
+       mov      rdi, gword ptr [rax]
+       cmp      dword ptr [rdi], edi
+       call     [Lab.Cmd:Execute(System.Object):this]
+       nop
+
+G_M000_IG03:                ;; offset=0x004A
+       add      rsp, 16
+       pop      rbp
+       ret
+
+; Total bytes of code 80
+
+; Assembly listing for method Lab.Program:Box(int) (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Instrumented Tier0 code
+; rbp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbp
+       sub      rsp, 16
+       lea      rbp, [rsp+0x10]
+       xor      eax, eax
+       mov      qword ptr [rbp-0x10], rax
+       mov      dword ptr [rbp-0x04], edi
+
+G_M000_IG02:                ;; offset=0x0013
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x10], rax
+       mov      rax, gword ptr [rbp-0x10]
+       mov      ecx, dword ptr [rbp-0x04]
+       mov      dword ptr [rax+0x08], ecx
+       mov      rsi, gword ptr [rbp-0x10]
+       mov      rax, ADDR
+       mov      rdi, gword ptr [rax]
+       cmp      dword ptr [rdi], edi
+       call     [Lab.Cmd:Execute(System.Object):this]
+       nop
+
+G_M000_IG03:                ;; offset=0x004A
+       add      rsp, 16
+       pop      rbp
+       ret
+
+; Total bytes of code 80
+
+; Assembly listing for method Lab.Program:Box(int) (Tier1)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier1 code
+; optimized code
+; optimized using Synthesized PGO
+; rsp based frame
+; partially interruptible
+; with Synthesized PGO: fgCalledCount is 100
+; No PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbx
+       mov      ebx, edi
+
+G_M000_IG02:                ;; offset=0x0003
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      dword ptr [rax+0x08], ebx
+       mov      rsi, rax
+       mov      rdi, ADDR
+       mov      rdi, gword ptr [rdi]
+       call     [Lab.Cmd:Execute(System.Object):this]
+       nop
+
+G_M000_IG03:                ;; offset=0x002C
+       pop      rbx
+       ret
+
+; Total bytes of code 46
+
+; Assembly listing for method Lab.Program:Capture(int) (Tier0)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier0 code
+; rbp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbp
+       sub      rsp, 32
+       lea      rbp, [rsp+0x20]
+       xor      eax, eax
+       mov      qword ptr [rbp-0x10], rax
+       mov      qword ptr [rbp-0x18], rax
+       mov      dword ptr [rbp-0x04], edi
+
+G_M000_IG02:                ;; offset=0x0017
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x10], rax
+       mov      rdi, gword ptr [rbp-0x10]
+       call     [Lab.Program+<>c__DisplayClass5_0:.ctor():this]
+       mov      rax, gword ptr [rbp-0x10]
+       mov      ecx, dword ptr [rbp-0x04]
+       mov      dword ptr [rax+0x08], ecx
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x18], rax
+       mov      rdi, gword ptr [rbp-0x18]
+       mov      rsi, gword ptr [rbp-0x10]
+       mov      rdx, ADDR
+       call     [System.MulticastDelegate:CtorClosed(System.Object,nint):this]
+       mov      rsi, gword ptr [rbp-0x18]
+       mov      rdi, ADDR
+       call     CORINFO_HELP_ASSIGN_REF
+       nop
+
+G_M000_IG03:                ;; offset=0x007D
+       add      rsp, 32
+       pop      rbp
+       ret
+
+; Total bytes of code 131
+
+; Assembly listing for method Lab.Program:Capture(int) (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Instrumented Tier0 code
+; rbp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+       push     rbp
+       sub      rsp, 32
+       lea      rbp, [rsp+0x20]
+       xor      eax, eax
+       mov      qword ptr [rbp-0x10], rax
+       mov      qword ptr [rbp-0x18], rax
+       mov      dword ptr [rbp-0x04], edi
+
+G_M000_IG02:                ;; offset=0x0017
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x10], rax
+       mov      rdi, gword ptr [rbp-0x10]
+       call     [Lab.Program+<>c__DisplayClass5_0:.ctor():this]
+       mov      rax, gword ptr [rbp-0x10]
+       mov      ecx, dword ptr [rbp-0x04]
+       mov      dword ptr [rax+0x08], ecx
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      gword ptr [rbp-0x18], rax
+       mov      rdi, gword ptr [rbp-0x18]
+       mov      rsi, gword ptr [rbp-0x10]
+       mov      rdx, ADDR
+       call     [System.MulticastDelegate:CtorClosed(System.Object,nint):this]
+       mov      rsi, gword ptr [rbp-0x18]
+       mov      rdi, ADDR
+       call     CORINFO_HELP_ASSIGN_REF
+       nop
+
+G_M000_IG03:                ;; offset=0x007D
+       add      rsp, 32
+       pop      rbp
+       ret
+
+; Total bytes of code 131
+
+; Assembly listing for method Lab.Program:Capture(int) (Tier1)
+; Emitting BLENDED_CODE for generic X64 + VEX on Unix
+; Tier1 code
+; optimized code
+; optimized using Synthesized PGO
+; rsp based frame
+; partially interruptible
+; with Synthesized PGO: fgCalledCount is 100
+; No PGO data
+; 1 inlinees with PGO data; 2 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+       push     r15
+       push     rbx
+       push     rax
+       mov      ebx, edi
+
+G_M000_IG02:                ;; offset=0x0006
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      r15, rax
+       mov      dword ptr [r15+0x08], ebx
+       mov      rdi, ADDR
+       call     CORINFO_HELP_NEWSFAST
+       mov      rbx, rax
+       lea      rdi, bword ptr [rbx+0x08]
+       mov      rsi, r15
+       call     CORINFO_HELP_ASSIGN_REF
+       mov      rdi, ADDR
+       mov      qword ptr [rbx+0x18], rdi
+       mov      rdi, ADDR
+       mov      rsi, rbx
+       call     CORINFO_HELP_ASSIGN_REF
+       nop
+
+G_M000_IG03:                ;; offset=0x005B
+       add      rsp, 8
+       pop      rbx
+       pop      r15
+       ret
+
+; Total bytes of code 99

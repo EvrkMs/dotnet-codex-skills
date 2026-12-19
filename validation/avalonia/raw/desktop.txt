@@ -1,0 +1,55 @@
+AOT=false
+  Determining projects to restore...
+  Restored /tmp/desktop/Desktop.csproj (in 366 ms).
+  Desktop -> /tmp/desktop/bin/Release/net10.0/linux-x64/Desktop.dll
+  Desktop -> /tmp/out-false/
+106188023	/tmp/out-false
+readyMs 1651.3
+window 10 rss 180756480
+last True
+
+real	0m1.739s
+user	0m1.564s
+sys	0m0.182s
+readyMs 1544.1
+window 10 rss 168185856
+last True
+
+real	0m1.604s
+user	0m1.437s
+sys	0m0.174s
+readyMs 1566.1
+window 10 rss 168902656
+last True
+
+real	0m1.668s
+user	0m1.470s
+sys	0m0.218s
+AOT=true
+  Determining projects to restore...
+  Restored /tmp/desktop/Desktop.csproj (in 439 ms).
+  Desktop -> /tmp/desktop/bin/Release/net10.0/linux-x64/Desktop.dll
+  Generating native code
+  Desktop -> /tmp/out-true/
+33863488	/tmp/out-true
+readyMs 165.4
+window 10 rss 118628352
+last True
+
+real	0m0.184s
+user	0m0.089s
+sys	0m0.071s
+readyMs 170.2
+window 10 rss 118702080
+last True
+
+real	0m0.189s
+user	0m0.094s
+sys	0m0.064s
+readyMs 149.7
+window 10 rss 118276096
+last True
+
+real	0m0.161s
+user	0m0.084s
+sys	0m0.045s
